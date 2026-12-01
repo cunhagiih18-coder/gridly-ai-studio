@@ -294,8 +294,8 @@ footer a:hover{color:#fff}
 <script>
 {
   // número do WhatsApp com 55 + DDD, só números
-  const WHATS = "55SEUNUMERO";
-  const msg = encodeURIComponent("Oi, Gisele! Vi a página do site novo e quero saber mais.");
+  const WHATS = "5547991384939";
+  const msg = encodeURIComponent("Oi, Gisele! Vi a página do site novo pra 2027 e quero saber mais.");
   const ok = /^55\d{10,11}$/.test(WHATS);
   document.querySelectorAll('.wa').forEach(a => {
     a.href = ok ? `https://wa.me/${WHATS}?text=${msg}` : `mailto:cunhagiih18@gmail.com?subject=${encodeURIComponent("Site novo para 2027")}&body=${msg}`;
