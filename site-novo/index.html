@@ -42,6 +42,10 @@ img{display:block;max-width:100%}
 .btn.w:hover{background:#fff}
 .btn.o{border:1px solid rgba(255,255,255,.22);color:#fff;padding:10px 16px;font-size:14px}
 .btn.o:hover{background:rgba(255,255,255,.06)}
+.navr{display:flex;align-items:center;gap:12px}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{font:inherit;font-size:11.5px;font-weight:600;letter-spacing:.06em;background:none;border:0;color:var(--dim);padding:6px 10px;border-radius:999px;cursor:pointer;min-width:36px;min-height:30px}
+.lang button.on{background:rgba(255,255,255,.1);color:var(--ink)}
 
 /* hero */
 .hero{position:relative;padding:150px 0 0;text-align:center;overflow:hidden}
@@ -175,7 +179,7 @@ footer a:hover{color:#fff}
   <div class="wrap">
     <a class="brand" href="/"><b>Gridly</b> AI Studio</a>
     <nav class="links"><a href="#cases">Projetos</a><a href="#incluso">O que vem</a><a href="#valor">Valor</a><a href="#duvidas">Dúvidas</a></nav>
-    <a class="btn o wa" href="#">Quero meu site</a>
+    <div class="navr"><div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="pt">PT</button><button type="button" data-lang="en">EN</button></div><a class="btn o wa" href="#">Começar meu projeto</a></div>
   </div>
 </header>
 
@@ -259,7 +263,7 @@ footer a:hover{color:#fff}
         <div class="v"><small>R$</small>1.997<small class="c">,90</small></div>
         <p class="pay">50% pra começar e 50% na entrega.</p>
         <ul><li>Site de uma página com até 7 seções</li><li>Design e texto inclusos</li><li>No ar em 7 dias</li><li>Uma rodada de ajustes</li></ul>
-        <a class="btn w wa" href="#">Quero meu site</a>
+        <a class="btn w wa" href="#">Começar meu projeto</a>
         <p class="note">Domínio e hospedagem ficam por conta da empresa. Se ainda não tiver, eu te ajudo a contratar.</p>
       </div>
     </div>
@@ -297,12 +301,42 @@ footer a:hover{color:#fff}
 {
   // número do WhatsApp com 55 + DDD, só números
   const WHATS = "5547991384939";
-  const msg = encodeURIComponent("Oi, Gisele! Vi a página do site novo pra 2027 e quero saber mais.");
   const ok = /^55\d{10,11}$/.test(WHATS);
-  document.querySelectorAll('.wa').forEach(a => {
-    a.href = ok ? `https://wa.me/${WHATS}?text=${msg}` : `mailto:cunhagiih18@gmail.com?subject=${encodeURIComponent("Site novo para 2027")}&body=${msg}`;
-    if (ok) { a.target = "_blank"; a.rel = "noopener"; }
-  });
+  function setWa(text) {
+    const msg = encodeURIComponent(text);
+    document.querySelectorAll('.wa').forEach(a => {
+      a.href = ok ? `https://wa.me/${WHATS}?text=${msg}` : `mailto:cunhagiih18@gmail.com?body=${msg}`;
+      if (ok) { a.target = "_blank"; a.rel = "noopener"; }
+    });
+  }
+
+  // ---- idioma (mesma chave do portfólio: localStorage "lang" e ?lang=) ----
+  const EN = {"Projetos": "Projects", "O que vem": "What's included", "Valor": "Pricing", "Dúvidas": "FAQ", "Começar meu projeto": "Start my project", "Comece 2027": "Start 2027", "com site novo.": "with a new website.", "Design, texto e estrutura prontos em 7 dias, pra sua empresa entrar no ano novo com uma página que transforma visita em contato.": "Design, copy and structure ready in 7 days, so your business starts the new year with a page that turns visitors into leads.", "Falar no WhatsApp": "Chat on WhatsApp", "Ver projetos": "See projects", "valor fechado": "flat fee", "7 dias": "7 days", "do briefing ao ar": "from brief to launch", "Até 12/12": "Until Dec 12", "pra fechar": "to book", "Site e blog de médico": "Website and blog for a physician", "O cliente te procura antes de te chamar.": "Clients look you up before they reach out.", "O que ele encontra hoje?": "What do they find today?", "1º": "1st", "A primeira impressão acontece no Google e no Instagram,": "First impressions happen on Google and Instagram,", "antes de qualquer conversa.": "before any conversation.", "Do primeiro papo ao site no ar,": "From our first call to your site going live,", "sem virar mais uma pendência": "without becoming another task", "arrastada por meses.": "dragging on for months.", "1 clique": "1 click", "Do site direto pro seu WhatsApp,": "From your website straight to your WhatsApp,", "com o cliente já sabendo o que você faz.": "with clients already knowing what you do.", "Sites e páginas que já estão no ar": "Websites and pages already live", "trazendo cliente.": "and bringing in clients.", "Alguns projetos recentes da Gridly, para profissionais e empresas de áreas bem diferentes.": "Recent Gridly projects for professionals and businesses in very different fields.", "Site de fisioterapia pensado pra levar ao agendamento": "Physiotherapy website designed to drive bookings", "Página de urologia com um tema delicado tratado com leveza": "Urology page that handles a delicate topic with warmth", "Página de imersão sobre neurociência e famílias": "Immersion page on neuroscience and families", "Marca de escritório de contabilidade, além dos números": "Brand identity for an accounting firm, beyond the numbers", "Ver todos os projetos ↗": "See all projects ↗", "Tudo o que vem no seu site novo.": "Everything your new website includes.", "Sem surpresa no meio do caminho.": "No surprises along the way.", "Design exclusivo": "Custom design", "Com a cara da sua marca, sem modelo genérico.": "Made for your brand, no generic templates.", "Texto escrito pra você": "Copy written for you", "A partir de uma conversa de 30 minutos.": "Based on a 30-minute conversation.", "Até 7 seções": "Up to 7 sections", "Topo, serviços, sobre, diferenciais, depoimentos, dúvidas e contato.": "Hero, services, about, differentiators, testimonials, FAQ and contact.", "Botão de WhatsApp": "WhatsApp button", "O cliente fala com você em um clique.": "Clients reach you in one click.", "Feito pro celular": "Mobile first", "Pensado primeiro pra tela onde está quem te procura.": "Designed first for the screen your clients actually use.", "Pronto pro Google": "Ready for Google", "Títulos, descrição e velocidade configurados.": "Titles, description and speed all set up.", "Uma rodada de ajustes": "One round of revisions", "Você revisa tudo antes de ir pro ar.": "You review everything before it goes live.", "No ar no seu domínio": "Live on your domain", "Eu publico e te entrego tudo funcionando.": "I publish it and hand it over fully working.", "Você entra com uma conversa.": "You bring a conversation.", "O resto é comigo.": "I handle the rest.", "Dia 1": "Day 1", "Conversa": "Kickoff call", "30 minutos pra eu entender sua empresa, seus clientes e o que você vende.": "30 minutes for me to understand your business, your clients and what you sell.", "Dias 2 a 4": "Days 2 to 4", "Criação": "Creation", "Escrevo os textos e desenho o site inteiro.": "I write the copy and design the whole website.", "Dia 5": "Day 5", "Sua revisão": "Your review", "Você vê tudo pronto e me diz o que quer ajustar.": "You see everything ready and tell me what to adjust.", "Dia 7": "Day 7", "No ar": "Live", "Site publicado e funcionando no seu domínio.": "Website published and running on your domain.", "Ano novo,": "New year,", "site novo.": "new website.", "Estou fechando poucos projetos neste fim de ano pra entregar todos antes das festas, com o cuidado que cada um merece.": "I'm taking on just a few projects this season so I can deliver all of them before the holidays, with the care each one deserves.", "Condição válida até 12 de dezembro": "Offer valid until December 12", "50% pra começar e 50% na entrega.": "50% to start and 50% on delivery.", "Site de uma página com até 7 seções": "One-page website with up to 7 sections", "Design e texto inclusos": "Design and copy included", "No ar em 7 dias": "Live in 7 days", "Domínio e hospedagem ficam por conta da empresa. Se ainda não tiver, eu te ajudo a contratar.": "Domain and hosting are paid by your business. If you don't have them yet, I'll help you set them up.", "Quem vai cuidar": "Who will take care", "do seu site.": "of your website.", "Sou a Gisele Cunha, designer digital e fundadora da Gridly AI Studio. Crio identidades, campanhas e páginas, e também construo o que desenho: do primeiro rascunho no Figma ao site publicado.": "I'm Gisele Cunha, a digital designer and the founder of Gridly AI Studio. I create brand identities, campaigns and pages, and I also build what I design: from the first Figma sketch to the published website.", "anos de experiência": "years of experience", "projetos entregues": "projects delivered", "Preciso ter os textos prontos?": "Do I need to have the copy ready?", "Não, o texto está incluso. Assim que a gente fecha, você recebe um briefing rápido sobre a sua empresa, seus serviços e seus clientes. Com as suas respostas, eu escrevo o site inteiro.": "No, copywriting is included. As soon as we close, you get a quick briefing about your business, services and clients. With your answers, I write the whole website.", "E se eu não tiver fotos boas?": "What if I don't have good photos?", "Sem problema. Posso usar fotos profissionais de banco de imagens que combinem com a sua marca. E se você quiser um site com a sua cara de verdade, também faço um ensaio profissional com IA a partir de algumas fotos suas, sem estúdio e sem fotógrafo. O ensaio é contratado à parte e as fotos ficam com você pra usar onde quiser.": "No problem. I can use professional stock photos that match your brand. And if you want a website that truly looks like you, I also create a professional AI photoshoot from a few of your own photos, with no studio and no photographer. The photoshoot is a separate add-on and the photos are yours to use anywhere.", "Domínio e hospedagem estão inclusos?": "Are domain and hosting included?", "Não, porque eles ficam no seu nome e são pagos direto pra empresa que hospeda o site. Se você ainda não tiver, eu te indico o que contratar e te acompanho no passo a passo. Se já tiver, eu uso o que você tem.": "No, because they stay in your name and are paid directly to the hosting company. If you don't have them yet, I'll tell you what to get and walk you through it step by step. If you already have them, I'll use what you have.", "Consigo mexer no site depois?": "Can I edit the website later?", "Sim. Te entrego o acesso e te mostro como trocar textos e fotos sem depender de ninguém.": "Yes. I give you access and show you how to change text and photos on your own.", "E se o meu negócio precisar de mais de uma página?": "What if my business needs more than one page?", "Dá pra crescer junto. Se fizer sentido ter páginas separadas, como uma por serviço ou um blog, a gente conversa sobre o que o seu negócio precisa e eu monto uma proposta sob medida.": "We can grow it together. If separate pages make sense, like one per service or a blog, we'll talk about what your business needs and I'll put together a custom proposal.", "Fechei depois do dia 12, ainda dá?": "I'm booking after December 12. Is that still possible?", "Dá sim. Dezembro ainda tem bastante dia útil depois do dia 12. A gente olha o seu caso e combina um prazo de entrega que funcione pra você.": "Yes. December still has plenty of working days after the 12th. We'll look at your case and agree on a delivery date that works for you.", "Bora deixar sua empresa": "Ready to get your business", "pronta pra 2027?": "set for 2027?", "Me chama no WhatsApp e a gente vê como deixar o seu site pronto ainda este mês.": "Message me on WhatsApp and let's get your website ready this month.", "Falar com a Gisele": "Talk to Gisele", "Gridly AI Studio · Estratégia, design e desenvolvimento de páginas": "Gridly AI Studio · Strategy, design and development of pages"};
+  const META = {
+    pt: { title: document.title, wa: "Oi, Gisele! Vi a página do site novo pra 2027 e quero saber mais." },
+    en: { title: "New website in 7 days | Gridly AI Studio", wa: "Hi Gisele! I saw your new website offer and I'd like to know more." }
+  };
+  const nodes = [];
+  const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  while (walk.nextNode()) {
+    const n = walk.currentNode, t = n.nodeValue.trim();
+    if (t && EN[t]) nodes.push([n, n.nodeValue, n.nodeValue.replace(t, EN[t])]);
+  }
+  const caseLinks = [...document.querySelectorAll('a[href^="/projetos"]')].map(a => [a, a.getAttribute('href')]);
+  function setLang(l) {
+    const lang = l === "en" ? "en" : "pt";
+    nodes.forEach(([n, pt, en]) => { n.nodeValue = lang === "en" ? en : pt; });
+    caseLinks.forEach(([a, h]) => a.setAttribute('href', lang === "en" ? h + '?lang=en' : h));
+    document.documentElement.lang = lang === "en" ? "en" : "pt-BR";
+    document.title = META[lang].title;
+    setWa(META[lang].wa);
+    document.querySelectorAll('.lang button').forEach(b => { const on = b.dataset.lang === lang; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+    try { localStorage.setItem('lang', lang); } catch (e) {}
+  }
+  document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+  let saved = null; try { saved = localStorage.getItem('lang'); } catch (e) {}
+  const urlLang = new URLSearchParams(location.search).get('lang');
+  setLang(urlLang || saved || ((navigator.language || 'pt').toLowerCase().startsWith('pt') ? 'pt' : 'en'));
 
   const nav = document.getElementById('nav');
   const onScroll = () => nav.classList.toggle('on', scrollY > 20);
