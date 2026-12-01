@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node build.mjs && mkdir -p public/p && cp -r p/. public/p/"
+    "build": "node build.mjs && mkdir -p public/p && cp -r p/. public/p/ && mkdir -p public/site-novo && cp site-novo/index.html public/site-novo/"
   },
   "dependencies": {
     "sharp": "^0.33.5"
