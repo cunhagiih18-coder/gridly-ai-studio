@@ -7,170 +7,172 @@
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="image" href="https://images.pexels.com/photos/3373721/pexels-photo-3373721.jpeg?auto=compress&cs=tinysrgb&w=2400">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&family=Instrument+Serif:ital@0;1&family=Sacramento&display=swap" rel="stylesheet">
 <style>
 :root{
-  --rose:#c9a597;      /* tom do fundo da foto */
-  --rose-d:#b88f80;
-  --ink:#2e2320;
-  --ink2:#5b4a44;
-  --cream:#fbf6f2;
-  --sage:#56664a;
-  --glass:rgba(255,250,246,.22);
-  --glass-b:rgba(255,255,255,.45);
+  --page:#f7f5ee;
+  --panel:#e7e9d8;
+  --olive:#4f6136;
+  --olive-d:#3c4a28;
+  --leaf:#6f9440;
+  --ink:#24271d;
+  --muted:#5f6452;
+  --gold:#e2bd73;
+  --line:rgba(36,39,29,.12);
 }
 *{box-sizing:border-box}
-html,body{margin:0;background:var(--rose);color:var(--ink);font-family:Montserrat,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+html,body{margin:0;background:var(--page);color:var(--ink);font-family:Poppins,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
+.serif{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400}
 
-.hero{position:relative;min-height:100vh;min-height:100svh;max-height:1100px;overflow:hidden;display:flex;flex-direction:column}
-.bg{position:absolute;top:0;right:0;bottom:0;width:56vw;z-index:0;overflow:hidden}
-.bg img{width:100%;height:100%;object-fit:cover;object-position:68% 28%;transform:scale(1.06);animation:zoom 2.4s cubic-bezier(.2,.7,.2,1) forwards}
-.bg::after{content:"";position:absolute;inset:0;
-  background:
-   linear-gradient(90deg,rgba(201,165,151,1) 0%,rgba(201,165,151,.55) 14%,rgba(201,165,151,0) 34%),
-   linear-gradient(0deg,rgba(60,38,32,.30) 0%,rgba(60,38,32,0) 28%)}
+.wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+
+/* NAV */
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+.logo{display:flex;flex-direction:column;align-items:center;line-height:1}
+.logo b{font:400 40px "Sacramento",cursive;color:var(--leaf);letter-spacing:.01em}
+.logo small{font:500 8.5px Poppins;letter-spacing:.55em;color:var(--olive-d);margin-top:-2px;padding-left:.55em}
+.menu{display:flex;gap:34px;font-size:13.5px;color:var(--muted)}
+.menu a{transition:.2s}.menu a:hover{color:var(--olive)}
+.nav-r{display:flex;gap:8px;align-items:center}
+.ig{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--panel);color:var(--olive)}
+.pill{display:inline-flex;align-items:center;gap:10px;border-radius:99px;padding:13px 22px;font:500 13px Poppins;transition:.25s}
+.pill.olive{background:var(--olive);color:#fff}
+.pill.olive:hover{background:var(--olive-d)}
+.pill.soft{background:#d6dac2;color:var(--olive-d)}
+.pill.soft:hover{background:#cbd0b3}
+
+/* HERO */
+.hero{position:relative;background:var(--panel);border-radius:28px;overflow:hidden;display:grid;grid-template-columns:1.08fr .92fr;min-height:640px}
+.hero::before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;left:-220px;bottom:-320px;background:radial-gradient(circle,rgba(255,255,255,.55),rgba(255,255,255,0) 65%)}
+.copy{position:relative;z-index:2;padding:72px 0 34px 56px;display:flex;flex-direction:column}
+.eyebrow{font-size:13px;color:var(--olive);display:flex;align-items:center;gap:10px}
+.eyebrow i{width:22px;height:1px;background:var(--olive)}
+h1{font:400 clamp(44px,4.4vw,62px)/1.06 Poppins;letter-spacing:-.035em;margin:22px 0 0;color:var(--ink)}
+h1 .serif{font-size:1.18em;letter-spacing:-.01em;color:var(--olive);line-height:.9}
+.lead{font:300 16px/1.7 Poppins;color:var(--muted);max-width:440px;margin:22px 0 0}
+.lead b{font-weight:500;color:var(--ink)}
+.ctas{display:flex;gap:10px;margin:30px 0 36px;flex-wrap:wrap}
+.ctas .pill{padding:16px 26px;font-size:14px}
+.ctas .pill.olive span{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#fff;color:var(--olive);font-size:12px}
+
+.feature{margin-top:auto;display:flex;gap:14px;align-items:center;background:#fff;border-radius:18px;padding:10px;width:max-content;max-width:100%;box-shadow:0 10px 30px rgba(60,74,40,.08)}
+.feature .th{width:96px;height:84px;border-radius:12px;overflow:hidden;flex:none;position:relative}
+.feature .th img{width:100%;height:100%;object-fit:cover}
+.feature .th em{position:absolute;top:6px;left:6px;font:500 9px Poppins;font-style:normal;background:#fff;color:var(--olive);padding:3px 7px;border-radius:99px}
+.feature h4{margin:0;font:400 italic 24px/1 "Instrument Serif",serif;color:var(--olive-d)}
+.feature p{margin:5px 0 8px;font-size:12px;line-height:1.45;color:var(--muted);max-width:210px}
+.feature .tags{display:flex;gap:6px;padding-right:8px}
+.feature .tags span{font-size:10.5px;color:var(--olive);background:var(--panel);padding:4px 9px;border-radius:99px}
+
+/* foto no arco */
+.visual{position:relative;display:flex;align-items:flex-end;justify-content:center;padding-top:56px}
+.arch{position:relative;width:min(430px,86%);height:96%;border-radius:999px 999px 0 0;overflow:hidden;background:#fff;
+  box-shadow:0 0 0 8px rgba(255,255,255,.55),0 0 0 9px rgba(226,189,115,.7),0 -20px 80px rgba(226,189,115,.35)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:52% 18%;transform:scale(1.04);animation:zoom 2.2s cubic-bezier(.2,.7,.2,1) forwards}
 @keyframes zoom{to{transform:scale(1)}}
+.chip{position:absolute;z-index:3;background:rgba(255,255,255,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:16px;padding:12px 16px;box-shadow:0 12px 30px rgba(60,74,40,.12)}
+.chip.rate{left:3%;top:24%;display:flex;gap:10px;align-items:center}
+.chip.rate .n{font:400 34px/1 "Instrument Serif",serif;color:var(--olive-d)}
+.chip.rate .st{color:#d5a645;font-size:12px;letter-spacing:2px}
+.chip.rate small{display:block;font-size:11px;color:var(--muted)}
+.chip.dra{right:5%;bottom:13%}
+.chip.dra b{display:block;font:400 italic 21px/1 "Instrument Serif",serif;color:var(--olive-d)}
+.chip.dra small{font-size:11px;color:var(--muted)}
 
-.wrap{position:relative;z-index:2;width:100%;max-width:1320px;margin:0 auto;padding:0 44px}
-
-nav{display:flex;align-items:center;justify-content:space-between;padding:28px 0}
-.logo{display:flex;flex-direction:column;line-height:1}
-.logo b{font:400 36px "Great Vibes",cursive;color:var(--ink);letter-spacing:.01em}
-.logo small{font:500 9px Montserrat;letter-spacing:.42em;color:var(--ink2);margin-top:5px;padding-left:3px}
-.menu{display:flex;gap:6px;padding:6px;border-radius:99px;background:var(--glass);border:1px solid var(--glass-b);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
-.menu a{font-size:12.5px;padding:10px 18px;border-radius:99px;color:var(--ink);transition:.25s}
-.menu a:hover{background:rgba(255,255,255,.5)}
-.cta-nav{display:inline-flex;align-items:center;gap:10px;font:500 12.5px Montserrat;letter-spacing:.04em;color:var(--cream);background:var(--ink);padding:14px 24px;border-radius:99px;transition:.25s}
-.cta-nav:hover{background:#000}
-
-.content{flex:1;display:flex;align-items:center;padding-top:8px;padding-bottom:24px}
-.copy{max-width:600px}
-.eyebrow{display:inline-flex;align-items:center;gap:12px;font:500 11px Montserrat;letter-spacing:.32em;text-transform:uppercase;color:var(--ink2)}
-.eyebrow i{width:38px;height:1px;background:var(--ink2);display:block}
-h1{font:300 clamp(60px,7.2vw,112px)/.9 "Cormorant Garamond",serif;letter-spacing:-.025em;margin:26px 0 0;color:var(--ink)}
-h1 em{font-style:italic;font-weight:300;display:block;padding-left:.9em}
-.lead{font:300 16.5px/1.75 Montserrat;color:var(--ink2);max-width:430px;margin:30px 0 0}
-.lead strong{font-weight:500;color:var(--ink)}
-.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:38px}
-.btn{display:inline-flex;align-items:center;gap:12px;border-radius:99px;padding:18px 30px;font:500 13px Montserrat;letter-spacing:.05em;transition:.25s}
-.btn.pri{background:var(--ink);color:var(--cream)}
-.btn.pri:hover{background:#000;transform:translateY(-2px)}
-.btn.pri span{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--cream);color:var(--ink);font-size:13px}
-.btn.ghost{color:var(--ink);border:1px solid rgba(46,35,32,.35)}
-.btn.ghost:hover{background:rgba(255,255,255,.35)}
-
-.bottom{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;padding-bottom:38px}
-.proof{display:flex;align-items:center;gap:16px}
-.proof .n{font:300 54px/1 "Cormorant Garamond",serif}
-.proof .stars{color:var(--ink);letter-spacing:3px;font-size:13px}
-.proof small{display:block;font-size:12px;color:var(--ink2);margin-top:4px}
-.proof .sep{width:1px;height:44px;background:rgba(46,35,32,.25)}
-.proof .tag{font:400 italic 20px "Cormorant Garamond",serif;color:var(--ink)}
-
-.card{position:absolute;right:44px;bottom:96px;z-index:3;width:300px;padding:18px;border-radius:26px;background:rgba(255,250,246,.18);border:1px solid rgba(255,255,255,.5);backdrop-filter:blur(18px) saturate(1.2);-webkit-backdrop-filter:blur(18px) saturate(1.2);color:#fff;box-shadow:0 20px 60px rgba(60,30,20,.18)}
-.card .top{display:flex;gap:14px;align-items:center}
-.card .thumb{width:84px;height:84px;border-radius:18px;overflow:hidden;flex:none}
-.card .thumb img{width:100%;height:100%;object-fit:cover;object-position:60% 40%}
-.card .k{font:500 10px Montserrat;letter-spacing:.28em;text-transform:uppercase;opacity:.9}
-.card h3{font:400 26px/1.05 "Cormorant Garamond",serif;margin:6px 0 0}
-.card .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
-.card .chips span{font-size:11px;padding:7px 12px;border-radius:99px;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.35)}
-.card a{display:flex;justify-content:space-between;align-items:center;margin-top:14px;padding:12px 16px;border-radius:14px;background:rgba(255,255,255,.92);color:var(--ink);font:500 12px Montserrat;letter-spacing:.03em}
-
-.marquee{position:relative;z-index:2;border-top:1px solid rgba(255,255,255,.35);background:rgba(46,35,32,.88);color:var(--cream);overflow:hidden;white-space:nowrap}
-.track{display:inline-flex;gap:46px;padding:17px 0;animation:mq 38s linear infinite}
-.track span{font:300 italic 21px "Cormorant Garamond",serif;letter-spacing:.02em;display:inline-flex;align-items:center;gap:46px}
-.track span::after{content:"✦";font-style:normal;font-size:10px;opacity:.6}
+/* faixa de protocolos */
+.mq{margin:14px 0 0;border-radius:20px;background:var(--olive);color:#eef0e2;overflow:hidden;white-space:nowrap}
+.track{display:inline-flex;padding:16px 0;animation:mq 40s linear infinite}
+.track span{display:inline-flex;align-items:center;gap:28px;padding-right:28px;font:400 italic 22px "Instrument Serif",serif}
+.track span::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
 @keyframes mq{to{transform:translateX(-50%)}}
 
-.credit{position:relative;z-index:2;text-align:center;font-size:11px;color:rgba(46,35,32,.7);padding:12px;background:var(--rose)}
+.credit{text-align:center;font-size:11px;color:var(--muted);padding:16px 0 22px}
 .credit a{text-decoration:underline}
 
-/* entrada */
-.r{opacity:0;transform:translateY(22px);animation:in 1s cubic-bezier(.2,.7,.2,1) forwards}
-.d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}.d4{animation-delay:.6s}.d5{animation-delay:.8s}
+.r{opacity:0;transform:translateY(18px);animation:in .9s cubic-bezier(.2,.7,.2,1) forwards}
+.d1{animation-delay:.1s}.d2{animation-delay:.22s}.d3{animation-delay:.34s}.d4{animation-delay:.46s}.d5{animation-delay:.6s}.d6{animation-delay:.8s}
 @keyframes in{to{opacity:1;transform:none}}
 
-@media (max-width:980px){
+@media (max-width:1020px){
   .menu{display:none}
-  .card{display:none}
+  .hero{grid-template-columns:1fr;min-height:0}
+  .copy{padding:40px 28px 0}
+  .visual{padding-top:30px;height:520px;order:2}
+  .feature{margin-top:28px}
 }
-@media (max-width:700px){
-  .wrap{padding:0 20px}
-  nav{padding:20px 0}
-  .logo b{font-size:30px}
-  .cta-nav{padding:11px 16px;font-size:11.5px}
-  .bg{width:100%;bottom:auto;height:54%}
-  .eyebrow{font-size:9.5px;letter-spacing:.24em}.eyebrow i{width:22px}.eyebrow .city{display:none}
-  .bg img{object-position:50% 22%}
-  .bg::after{background:
-    linear-gradient(0deg,rgba(201,165,151,1) 0%,rgba(201,165,151,.6) 18%,rgba(201,165,151,0) 40%)}
-  .content{align-items:flex-end;padding-top:0;padding-bottom:10px}
-  h1{font-size:60px;margin-top:14px}
-  h1 em{padding-left:.6em}
-  .lead{font-size:15px;margin-top:18px}
-  .ctas{flex-direction:column;margin-top:22px;gap:10px}
-  .btn{padding:16px 24px}
-  .btn{justify-content:center}
-  .bottom{padding-bottom:26px}
-  .proof .n{font-size:44px}
-  .proof .tag{display:none}.proof .sep{display:none}
+@media (max-width:560px){
+  .wrap{padding:0 12px}
+  nav{padding:14px 6px}
+  .logo b{font-size:32px}
+  .ig{display:none}
+  .nav-r .pill{padding:11px 16px;font-size:12px}
+  .hero{border-radius:22px}
+  .copy{padding:32px 20px 0}
+  .eyebrow{font-size:12px}
+  h1{font-size:36px;margin-top:16px}
+  .lead{font-size:14.5px}
+  .ctas{flex-direction:column}
+  .ctas .pill{justify-content:center}
+  .feature{display:none}
+  .ctas{margin-bottom:0}
+  .visual{height:430px}
+  .arch{width:82%}
+  .chip.rate{left:3%;top:30%;padding:10px 12px}
+  .chip.rate .n{font-size:28px}
+  .chip.dra{right:3%;bottom:8%;padding:10px 12px}
+  .chip.dra b{font-size:18px}
+  .mq{border-radius:16px}
+  .track span{font-size:19px}
 }
 </style>
 </head>
 <body>
+<div class="wrap">
+  <nav class="r">
+    <a href="#" class="logo"><b>Victória Zucki</b><small>ESTÉTICA</small></a>
+    <div class="menu"><a href="#">Protocolos</a><a href="#">Face</a><a href="#">Corpo</a><a href="#">Cabelo</a><a href="#">A clínica</a></div>
+    <div class="nav-r">
+      <a class="ig" href="https://instagram.com/dra.victoriazucki" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+      </a>
+      <a class="pill olive" href="https://contate.me/draviczucki" target="_blank" rel="noopener">Agendar avaliação</a>
+    </div>
+  </nav>
 
-<section class="hero">
-  <div class="bg"><img src="https://images.pexels.com/photos/3373721/pexels-photo-3373721.jpeg?auto=compress&cs=tinysrgb&w=2400" alt=""></div>
-
-  <div class="wrap">
-    <nav class="r">
-      <a href="#" class="logo"><b>Victória Zucki</b><small>ESTÉTICA AVANÇADA</small></a>
-      <div class="menu">
-        <a href="#">Protocolos</a><a href="#">Face</a><a href="#">Corpo</a><a href="#">Cabelo</a><a href="#">A Dra.</a>
-      </div>
-      <a class="cta-nav" href="https://contate.me/draviczucki" target="_blank" rel="noopener">Agendar avaliação</a>
-    </nav>
-  </div>
-
-  <div class="wrap content">
+  <section class="hero">
     <div class="copy">
-      <div class="eyebrow r d1"><i></i>Estética avançada<span class="city"> · Balneário Camboriú</span></div>
-      <h1 class="r d2">Além da<em>estética.</em></h1>
-      <p class="lead r d3">Protocolos exclusivos da <strong>Dra. Victória Zucki</strong> para face, corpo e cabelo. Resultados naturais, com olhar sensível e propósito.</p>
+      <div class="eyebrow r d1"><i></i>Estética avançada em Balneário Camboriú</div>
+      <h1 class="r d2">Cuidar de você vai <span class="serif">além da estética.</span></h1>
+      <p class="lead r d3">Protocolos exclusivos da <b>Dra. Victória Zucki</b> para face, corpo e cabelo, pensados para resultados naturais e com propósito.</p>
       <div class="ctas r d4">
-        <a class="btn pri" href="https://contate.me/draviczucki" target="_blank" rel="noopener">Agendar minha avaliação <span>→</span></a>
-        <a class="btn ghost" href="#">Conhecer os protocolos VZ</a>
+        <a class="pill olive" href="https://contate.me/draviczucki" target="_blank" rel="noopener">Agendar minha avaliação <span>→</span></a>
+        <a class="pill soft" href="#">Conhecer os protocolos</a>
+      </div>
+
+      <div class="feature r d6">
+        <div class="th"><img src="/p/victoria-zucki/tratamento.jpg" alt="Atendimento na clínica"><em>Protocolos VZ</em></div>
+        <div>
+          <h4>Face • Corpo • Cabelo</h4>
+          <p>Harmonização, tricologia e protocolos autorais da clínica.</p>
+          <div class="tags"><span>Lips by VZ</span><span>VZ Skin Glass</span><span>Hair Care</span></div>
+        </div>
       </div>
     </div>
-  </div>
 
-  <div class="wrap bottom r d5">
-    <div class="proof">
-      <div class="n">5,0</div>
-      <div><div class="stars">★★★★★</div><small>167 avaliações no Google</small></div>
-      <div class="sep"></div>
-      <div class="tag">Alma inquieta, olhar sensível e propósito.</div>
+    <div class="visual r d3">
+      <div class="arch"><img src="/p/victoria-zucki/dra-victoria.jpg" alt="Dra. Victória Zucki na clínica"></div>
+      <div class="chip rate r d5"><div class="n">5,0</div><div><div class="st">★★★★★</div><small>167 avaliações no Google</small></div></div>
+      <div class="chip dra r d6"><b>Dra. Victória Zucki</b><small>Alma inquieta, olhar sensível e propósito</small></div>
     </div>
-    <div class="card">
-      <div class="top">
-        <div class="thumb"><img src="https://images.pexels.com/photos/34220532/pexels-photo-34220532.jpeg?auto=compress&cs=tinysrgb&w=400" alt=""></div>
-        <div><div class="k">Protocolos VZ</div><h3>Harmonização<br>&amp; Tricologia</h3></div>
-      </div>
-      <div class="chips"><span>Lips by VZ</span><span>VZ Skin Glass</span><span>VZ Sculpt</span><span>Hair Care</span></div>
-      <a href="https://contate.me/draviczucki" target="_blank" rel="noopener">Quero saber qual é o meu <span>→</span></a>
-    </div>
-  </div>
+  </section>
 
-  <div class="marquee"><div class="track">
+  <div class="mq r d6"><div class="track">
     <span>VZ Glute</span><span>Lips by VZ</span><span>VZ HIPRO</span><span>VZ Relax</span><span>VZ Sculpt</span><span>VZ Lavieen</span><span>VZ Acne Free</span><span>VZ Skin Glass</span><span>VZ Slim</span><span>Hair Care</span>
     <span>VZ Glute</span><span>Lips by VZ</span><span>VZ HIPRO</span><span>VZ Relax</span><span>VZ Sculpt</span><span>VZ Lavieen</span><span>VZ Acne Free</span><span>VZ Skin Glass</span><span>VZ Slim</span><span>Hair Care</span>
   </div></div>
-</section>
 
-<div class="credit">Prévia de redesign feita por <a href="https://gridly-ai-studio.vercel.app" target="_blank" rel="noopener">Gisele Cunha · Gridly AI Studio</a> · imagens ilustrativas</div>
-
+  <div class="credit">Prévia de redesign feita por <a href="https://gridly-ai-studio.vercel.app" target="_blank" rel="noopener">Gisele Cunha · Gridly AI Studio</a></div>
+</div>
 </body>
 </html>
