@@ -25,12 +25,12 @@ html,body{margin:0;background:var(--rose);color:var(--ink);font-family:Montserra
 a{color:inherit;text-decoration:none}
 
 .hero{position:relative;min-height:100vh;min-height:100svh;overflow:hidden;display:flex;flex-direction:column}
-.bg{position:absolute;inset:0;z-index:0}
-.bg img{width:100%;height:100%;object-fit:cover;object-position:62% 30%;transform:scale(1.06);animation:zoom 2.4s cubic-bezier(.2,.7,.2,1) forwards}
+.bg{position:absolute;top:0;right:0;bottom:0;width:56vw;z-index:0;overflow:hidden}
+.bg img{width:100%;height:100%;object-fit:cover;object-position:50% 28%;transform:scale(1.06);animation:zoom 2.4s cubic-bezier(.2,.7,.2,1) forwards}
 .bg::after{content:"";position:absolute;inset:0;
   background:
-   linear-gradient(90deg,rgba(201,165,151,.96) 0%,rgba(201,165,151,.86) 26%,rgba(201,165,151,.25) 50%,rgba(201,165,151,0) 64%),
-   linear-gradient(0deg,rgba(60,38,32,.28) 0%,rgba(60,38,32,0) 30%)}
+   linear-gradient(90deg,rgba(201,165,151,1) 0%,rgba(201,165,151,.55) 14%,rgba(201,165,151,0) 34%),
+   linear-gradient(0deg,rgba(60,38,32,.30) 0%,rgba(60,38,32,0) 28%)}
 @keyframes zoom{to{transform:scale(1)}}
 
 .wrap{position:relative;z-index:2;width:100%;max-width:1320px;margin:0 auto;padding:0 44px}
@@ -102,9 +102,10 @@ h1 em{font-style:italic;font-weight:300;display:block;padding-left:.9em}
   nav{padding:20px 0}
   .logo b{font-size:30px}
   .cta-nav{padding:11px 16px;font-size:11.5px}
-  .bg img{object-position:58% 20%}
+  .bg{width:100%;bottom:auto;height:62%}
+  .bg img{object-position:50% 22%}
   .bg::after{background:
-    linear-gradient(0deg,rgba(201,165,151,1) 0%,rgba(201,165,151,.95) 38%,rgba(201,165,151,.35) 60%,rgba(201,165,151,0) 76%)}
+    linear-gradient(0deg,rgba(201,165,151,1) 0%,rgba(201,165,151,.6) 18%,rgba(201,165,151,0) 40%)}
   .content{align-items:flex-end;padding:0 0 12px}
   h1{font-size:68px;margin-top:16px}
   h1 em{padding-left:.6em}
