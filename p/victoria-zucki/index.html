@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clínica Victória Zucki · Além da estética</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Montserrat:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f1ea;--ink:#2b2824;--muted:#6e675e;--sage:#5f7350;--sage2:#e6e9dc;--gold:#c8a36a;--line:rgba(43,40,36,.14)}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Montserrat,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:26px 0}
+.logo{display:flex;flex-direction:column;line-height:1}
+.logo b{font:400 34px "Great Vibes",cursive;color:var(--sage)}
+.logo small{font:600 9.5px Montserrat;letter-spacing:.38em;color:var(--muted);margin-top:4px;padding-left:2px}
+.menu{display:flex;gap:34px;font-size:13.5px;color:var(--muted)}
+.menu a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:99px;padding:15px 26px;font:600 13px Montserrat;letter-spacing:.04em;transition:.2s}
+.btn.pri{background:var(--sage);color:#fff}
+.btn.pri:hover{background:#4f6142}
+.btn.ghost{border:1px solid var(--line)}
+.btn.ghost:hover{border-color:var(--ink)}
+.btn.sm{padding:11px 20px;font-size:12.5px}
+
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:34px 0 70px}
+h1{font:400 clamp(60px,7.2vw,104px)/.92 "Cormorant Garamond",serif;letter-spacing:-.015em;margin:0}
+h1 em{font-style:italic;color:var(--sage)}
+.lead{font-size:18px;line-height:1.65;color:var(--muted);max-width:460px;margin:28px 0 8px}
+.areas{display:flex;gap:12px;align-items:center;font:500 14px Montserrat;letter-spacing:.22em;text-transform:uppercase;color:var(--ink);margin:18px 0 34px}
+.areas i{width:5px;height:5px;border-radius:50%;background:var(--gold);display:inline-block}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.proof{display:flex;align-items:center;gap:14px;margin-top:38px;padding-top:26px;border-top:1px solid var(--line);max-width:460px}
+.stars{color:var(--gold);letter-spacing:2px;font-size:15px}
+.proof b{font:500 30px "Cormorant Garamond",serif}
+.proof span{font-size:13px;color:var(--muted);line-height:1.4}
+
+.visual{position:relative;height:640px}
+.arch{position:absolute;overflow:hidden;border-radius:999px 999px 18px 18px;box-shadow:0 30px 60px rgba(60,50,35,.16)}
+.arch img{width:100%;height:100%;object-fit:cover;display:block}
+.a1{right:0;top:0;width:78%;height:100%;border:1px solid rgba(200,163,106,.45);outline:10px solid rgba(255,255,255,.55);outline-offset:-1px}
+.a1 img{object-position:50% 30%}
+.a2{left:0;bottom:46px;width:42%;height:46%;border:6px solid var(--bg)}
+.a2 img{object-position:30% 50%}
+.tag{position:absolute;left:4%;top:16%;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 14px 30px rgba(60,50,35,.12);font-size:12.5px;color:var(--muted);line-height:1.45}
+.tag b{display:block;font:500 italic 22px "Cormorant Garamond",serif;color:var(--ink)}
+
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:22px 0;background:#f1ebe2}
+.track{display:inline-flex;gap:46px;animation:mq 38s linear infinite;font:italic 400 28px "Cormorant Garamond",serif;color:var(--ink)}
+.track span{display:inline-flex;align-items:center;gap:46px}
+.track span::after{content:"✦";font-style:normal;font-size:13px;color:var(--gold)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+.credit{text-align:center;font-size:11.5px;color:var(--muted);padding:18px 16px 26px;letter-spacing:.02em}
+.credit a{color:var(--sage);font-weight:600}
+
+@media (prefers-reduced-motion:no-preference){
+ .hero>div:first-child>*{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+ .hero>div:first-child>*:nth-child(2){animation-delay:.08s}.hero>div:first-child>*:nth-child(3){animation-delay:.16s}.hero>div:first-child>*:nth-child(4){animation-delay:.24s}.hero>div:first-child>*:nth-child(5){animation-delay:.32s}
+ .a1{animation:fade 1.2s .1s both}.a2{animation:fade 1.2s .35s both}.tag{animation:up 1s .6s both}
+ @keyframes up{from{opacity:0;transform:translateY(18px)}}
+ @keyframes fade{from{opacity:0;transform:scale(.97)}}
+}
+@media (max-width:920px){
+ .menu{display:none}
+ .hero{grid-template-columns:1fr;gap:34px;padding:10px 0 50px}
+ .visual{height:520px;order:-1}
+ .a1{width:80%}
+ .lead{font-size:16.5px}
+}
+@media (max-width:560px){
+ .wrap{padding:0 18px}
+ nav{padding:18px 0}
+ .logo b{font-size:28px}
+ nav .btn.sm{padding:10px 14px;font-size:11.5px}
+ .visual{height:430px}
+ .a1{width:82%}
+ .a2{width:46%;height:42%;bottom:20px}
+ .tag{top:8%;left:0;padding:11px 14px}
+ .tag b{font-size:19px}
+ .areas{font-size:12px;letter-spacing:.16em}
+ .btn{padding:14px 22px}
+ .track{font-size:23px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <nav>
+  <a class="logo" href="#"><b>Victória Zucki</b><small>ESTÉTICA AVANÇADA</small></a>
+  <div class="menu"><a href="#">Tratamentos</a><a href="#">A clínica</a><a href="#">Sobre a Dra.</a><a href="#">Contato</a></div>
+  <a class="btn pri sm" href="https://contate.me/draviczucki" target="_blank" rel="noopener">Agendar avaliação</a>
+ </nav>
+
+ <section class="hero">
+  <div>
+   <h1>Além da<br><em>estética.</em></h1>
+   <p class="lead">Alma inquieta, olhar sensível e propósito. Protocolos exclusivos da Dra. Victória Zucki, em Balneário Camboriú.</p>
+   <div class="areas">Face <i></i> Corpo <i></i> Cabelo</div>
+   <div class="ctas">
+    <a class="btn pri" href="https://contate.me/draviczucki" target="_blank" rel="noopener">Agendar avaliação →</a>
+    <a class="btn ghost" href="#protocolos">Conhecer os protocolos</a>
+   </div>
+   <div class="proof">
+    <b>5,0</b>
+    <div><div class="stars">★★★★★</div><span>167 avaliações no Google</span></div>
+   </div>
+  </div>
+
+  <div class="visual">
+   <div class="arch a1"><img src="/p/victoria-zucki/dra-victoria.jpg" alt="Dra. Victória Zucki na clínica"></div>
+   <div class="arch a2"><img src="/p/victoria-zucki/tratamento.jpg" alt="Atendimento na clínica"></div>
+   <div class="tag"><b>Dra. Victória</b>Harmonização + Tricologia</div>
+  </div>
+ </section>
+</div>
+
+<div class="marquee" id="protocolos"><div class="track">
+ <span>VZ Glute</span><span>Lips by VZ</span><span>VZ HIPRO</span><span>VZ Relax</span><span>VZ Sculpt</span><span>VZ Lavieen</span><span>VZ Acne Free</span><span>VZ Skin Glass</span><span>VZ Slim</span><span>Hair Care</span>
+ <span>VZ Glute</span><span>Lips by VZ</span><span>VZ HIPRO</span><span>VZ Relax</span><span>VZ Sculpt</span><span>VZ Lavieen</span><span>VZ Acne Free</span><span>VZ Skin Glass</span><span>VZ Slim</span><span>Hair Care</span>
+</div></div>
+
+<p class="credit">Prévia de redesign feita por <a href="https://gridly-ai-studio.vercel.app" target="_blank" rel="noopener">Gisele Cunha · Gridly AI Studio</a></p>
+</body>
+</html>
