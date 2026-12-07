@@ -39,6 +39,8 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:10px 0
 .pill.dark{background:var(--ink);color:#fff}
 .pill.dark:hover{background:#000}
 .pill svg{width:16px;height:16px}
+.burger{display:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--sand);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+.burger span{width:16px;height:1.6px;background:var(--ink);border-radius:2px}
 
 .hero{display:grid;grid-template-columns:1fr 1fr;gap:26px;padding:44px 0 30px}
 .left{display:flex;flex-direction:column}
@@ -70,7 +72,7 @@ h1 span{color:var(--gold)}
 .stars{text-align:right;font-size:12px;color:var(--muted);white-space:nowrap}
 .stars b{display:block;font:300 34px/1 Poppins;letter-spacing:-.04em;color:var(--ink)}
 .stars em{font-style:normal;color:var(--gold);letter-spacing:2px}
-.shot.tall{flex:1;min-height:500px;border-radius:200px 200px 22px 22px}
+.shot.tall{flex:1;min-height:500px;border-radius:22px}
 .shot.tall>img{position:absolute;inset:0;object-position:62% 35%}
 
 .dcard{position:absolute;left:16px;right:16px;bottom:16px;display:flex;gap:14px;align-items:center;background:#fff;border-radius:18px;padding:10px;box-shadow:0 14px 40px rgba(48,38,30,.18)}
@@ -100,17 +102,22 @@ h1 span{color:var(--gold)}
   .wrap{padding:0 16px}
   .bar{font-size:11px}
   .logo b{font-size:42px}
-  .nav-cta{padding:10px 15px;font-size:12px}
+  .nav-cta{display:none}
+  .burger{display:flex}
   .hero{grid-template-columns:1fr;gap:22px;padding-top:30px}
   .eyebrow{font-size:10.5px;letter-spacing:.1em;line-height:1.6}
   h1{font-size:35px}
   .lead{font-size:14.5px}
-  .ctas{flex-direction:column}
-  .ctas .pill{justify-content:center}
+  .ctas{flex-wrap:nowrap;gap:8px}
+  .ctas .pill{padding:14px 16px;font-size:13px;white-space:nowrap}
+  .ctas .pill svg{display:none}
+  .ctas .pill{flex:1;justify-content:center}
+  .xl{display:none}
+  html,body{overflow-x:hidden}
   .shot.wide{min-height:220px;flex:none;height:220px}
   .face{width:74px;height:74px}
   .quote p{font-size:17px}
-  .shot.tall{min-height:0;flex:none;height:470px;border-radius:160px 160px 22px 22px}
+  .shot.tall{min-height:0;flex:none;height:470px;border-radius:22px}
   .shot.tall>img{object-position:60% 30%}
   .dcard{left:10px;right:10px;bottom:10px;gap:10px}
   .ba{width:124px;height:78px}
@@ -127,6 +134,7 @@ h1 span{color:var(--gold)}
     <a href="#" class="logo"><b>liv</b><small>ESTÉTICA &amp; BEM ESTAR</small></a>
     <div class="menu"><a href="#">Início</a><a href="#">Crio Liv</a><a href="#">Diástase Dream</a><a href="#">Faciais</a><a href="#">Resultados</a><a href="#">Onde estamos</a></div>
     <a class="pill dark nav-cta" href="https://wa.link/gec5ke" target="_blank" rel="noopener">Agendar avaliação</a>
+    <button class="burger" aria-label="Menu"><span></span><span></span></button>
   </nav>
 </div></header>
 
@@ -139,9 +147,9 @@ h1 span{color:var(--gold)}
       <div class="ctas r d4">
         <a class="pill gold" href="https://wa.link/gec5ke" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>
-          Agendar minha avaliação
+          Agendar <span class="xl">minha </span>avaliação
         </a>
-        <a class="pill line" href="#">Ver resultados reais</a>
+        <a class="pill line" href="#">Ver resultados<span class="xl"> reais</span></a>
       </div>
       <div class="shot wide r d5">
         <img src="/p/liv-estetica/crio.jpg" alt="Aplicação de Crio Liv na clínica">
