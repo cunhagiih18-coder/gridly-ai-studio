@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Purrfect Grooming · Mobile Pet Spa · South Florida</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#f6fbff;
+  --pink:#ff4f8b;
+  --pink-l:#dcefff;
+  --ink:#0f2547;
+  --muted:#4c5d78;
+  --blue:#1e88e5;
+  --yellow:#ffd84d;
+}
+*{box-sizing:border-box}
+html,body{margin:0;color:var(--ink);font-family:Poppins,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{background-color:var(--cream);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='%2316131a' fill-opacity='.045'%3E%3Cg transform='translate(18 20) rotate(-18)'%3E%3Cellipse cx='6' cy='6' rx='3' ry='4'/%3E%3Cellipse cx='13' cy='3' rx='3' ry='4'/%3E%3Cellipse cx='20' cy='6' rx='3' ry='4'/%3E%3Cpath d='M13 10c-4 0-7 5-7 8 0 2 2 3 3.5 3s2.3-.8 3.5-.8 2 .8 3.5.8 3.5-1 3.5-3c0-3-3-8-7-8Z'/%3E%3C/g%3E%3Cg transform='translate(74 72) rotate(16)'%3E%3Cellipse cx='6' cy='6' rx='3' ry='4'/%3E%3Cellipse cx='13' cy='3' rx='3' ry='4'/%3E%3Cellipse cx='20' cy='6' rx='3' ry='4'/%3E%3Cpath d='M13 10c-4 0-7 5-7 8 0 2 2 3 3.5 3s2.3-.8 3.5-.8 2 .8 3.5.8 3.5-1 3.5-3c0-3-3-8-7-8Z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}
+img{display:block}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+
+.top{background:var(--ink);color:#fff;font-size:12.5px;font-weight:600}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:8px;padding-bottom:8px}
+.top a{margin-left:18px}
+
+header{border-bottom:2px solid var(--ink);background:var(--cream)}
+nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:22px;letter-spacing:-.03em}
+.logo span{background:var(--blue);color:#fff;border:2px solid var(--ink);border-radius:8px;padding:1px 9px;font-size:12.5px;font-weight:700;letter-spacing:0;transform:rotate(-3deg);box-shadow:2px 2px 0 var(--ink)}
+.menu{display:flex;gap:28px;font-size:14px;font-weight:600}
+.menu a{display:flex;align-items:center;gap:7px}
+.menu svg{width:17px;height:17px}
+.btn{display:inline-flex;align-items:center;gap:9px;border:2px solid var(--ink);border-radius:12px;padding:12px 20px;font-weight:700;font-size:14.5px;box-shadow:4px 4px 0 var(--ink);transition:transform .15s,box-shadow .15s;background:#fff}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.btn.pink{background:var(--pink)}
+.btn svg{width:15px;height:15px}
+.burger{display:none}
+
+.hero{display:grid;grid-template-columns:1.02fr .98fr;gap:30px;align-items:center;padding:52px 0 34px}
+.tag{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;font-size:12px;font-weight:700;letter-spacing:.04em;padding:7px 12px;border-radius:8px;transform:rotate(-2deg)}
+.tag i{font-style:normal}
+h1{font-size:clamp(42px,4.5vw,60px);line-height:1;font-weight:800;letter-spacing:-.045em;margin:22px 0 0}
+h1 .hl{position:relative;white-space:nowrap}
+h1 .hl::before{content:"";position:absolute;left:-6px;right:-6px;bottom:.06em;height:.36em;background:var(--pink);z-index:-1;transform:rotate(-1.5deg);border-radius:6px}
+h1 .hl{z-index:0}
+.lead{font-size:16px;line-height:1.65;color:var(--muted);max-width:460px;margin:20px 0 0}
+.lead b{color:var(--ink)}
+.ctas{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap}
+.ctas .btn{padding:14px 22px;font-size:15px}
+
+.art{position:relative;height:520px}
+.blob{position:absolute;overflow:hidden;border:3px solid var(--ink);background:var(--pink-l)}
+.blob img{width:100%;height:100%;object-fit:cover}
+.b1{right:20px;top:10px;width:400px;height:420px;border-radius:58% 42% 50% 50% / 46% 52% 48% 54%;box-shadow:10px 10px 0 var(--blue)}
+.van{position:absolute;left:-30px;top:6px;width:250px;z-index:3;filter:drop-shadow(4px 6px 0 rgba(15,37,71,.18));animation:drive 3s ease-in-out infinite alternate}
+@keyframes drive{to{transform:translateX(12px) rotate(-1deg)}}
+.live{position:absolute;left:70px;bottom:206px;z-index:4;box-shadow:2px 2px 0 var(--ink);background:#e53935;color:#fff;font-size:10px;font-weight:700;padding:3px 8px;border-radius:6px;border:2px solid var(--ink);letter-spacing:.06em}
+.live::before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:#fff;margin-right:5px;vertical-align:1px;animation:blink 1s infinite}
+@keyframes blink{50%{opacity:.2}}
+.b1 img{object-position:52% 40%}
+.b2{left:0;bottom:0;width:230px;height:230px;border-radius:50% 50% 46% 54% / 56% 48% 52% 44%;box-shadow:6px 6px 0 var(--ink)}
+.b2 img{object-position:55% 40%;transform:scale(1.15)}
+.badge{position:absolute;right:0;bottom:40px;width:128px;height:128px;border-radius:50%;background:#fff;border:3px solid var(--ink);display:grid;place-items:center;box-shadow:4px 4px 0 var(--ink)}
+.badge svg.ring{position:absolute;inset:6px;width:calc(100% - 12px);height:calc(100% - 12px);animation:spin 18s linear infinite}
+.badge b{font-size:24px;font-weight:800;line-height:1;text-align:center}
+.badge b small{display:block;font-size:11px;color:#e5a400;letter-spacing:1px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.doodle{position:absolute;stroke:var(--ink);stroke-width:3;fill:none;stroke-linecap:round}
+.dd1{left:60px;top:150px;width:80px}
+.dd2{right:-6px;top:-4px;width:46px}
+.dd3{left:250px;bottom:20px;width:70px}
+
+.feats{display:flex;justify-content:center;gap:0;margin:6px auto 30px;background:#fff;border:2px solid var(--ink);border-radius:16px;box-shadow:5px 5px 0 var(--ink);width:max-content;max-width:100%}
+.feat{display:flex;align-items:center;gap:12px;padding:14px 26px}
+.feat+.feat{border-left:2px solid var(--ink)}
+.feat .ico{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--pink-l);font-size:19px}
+.feat b{display:block;font-size:14px}
+.feat small{font-size:12px;color:var(--muted)}
+
+.credit{text-align:center;font-size:11px;color:var(--muted);padding:0 0 22px}
+.credit a{text-decoration:underline}
+
+.r{opacity:0;transform:translateY(16px);animation:in .8s cubic-bezier(.2,.7,.2,1) forwards}
+.d1{animation-delay:.05s}.d2{animation-delay:.15s}.d3{animation-delay:.25s}.d4{animation-delay:.35s}.d5{animation-delay:.5s}
+@keyframes in{to{opacity:1;transform:none}}
+
+@media (max-width:1000px){.menu{display:none}}
+@media (max-width:820px){
+  html,body{overflow-x:hidden}
+  .wrap{padding:0 18px}
+  .top .wrap{justify-content:center}.top .links{display:none}
+  .nav-cta{display:none}
+  .burger{display:inline-flex;padding:10px 12px;box-shadow:3px 3px 0 var(--ink)}
+  .hero{grid-template-columns:1fr;padding-top:30px;gap:10px}
+  h1{font-size:44px}
+  .lead{font-size:15px}
+  .ctas{flex-wrap:nowrap;gap:10px}
+  .ctas .btn{flex:1;justify-content:center;padding:13px 10px;font-size:14px;white-space:nowrap}
+  .ctas .btn svg{display:none}
+  .art{height:420px;margin-top:20px}
+  .b1{width:290px;height:310px;right:4px}
+  .b2{width:160px;height:160px}
+  .badge{width:104px;height:104px;bottom:6px;right:4px}
+  .badge b{font-size:20px}
+  .xl{display:none}
+  .dd1{left:10px;top:70px;width:56px}.dd3{display:none}
+  .van{width:170px;left:-10px;top:-14px}
+  .live{left:24px;bottom:150px;font-size:9px}
+  .feats{flex-direction:column;width:100%}
+  .feat+.feat{border-left:0;border-top:2px solid var(--ink)}
+}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><span>🚐 Mobile pet spa across South Florida · 1 888 530-PAWS</span><span class="links"><a href="tel:+18885307297">Call us</a><a href="https://booking.moego.pet/ol/VlegacIV/book" target="_blank" rel="noopener">Book online</a></span></div></div>
+<header><div class="wrap">
+  <nav>
+    <a href="#" class="logo">🐾 Purrfect <span>MOBILE PET SPA</span></a>
+    <div class="menu">
+      <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg>Grooming</a>
+      <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="m10 9 5 2-5 2z"/></svg>Live Pet Cam</a>
+      <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="11" r="2"/><path d="m21 16-5-5-9 8"/></svg>Gallery</a>
+      <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>Reviews</a>
+    </div>
+    <a class="btn pink nav-cta" href="https://booking.moego.pet/ol/VlegacIV/book" target="_blank" rel="noopener">Book now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="btn burger" href="#" aria-label="Menu"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 8h16M4 16h16"/></svg></a>
+  </nav>
+</div></header>
+
+<div class="wrap">
+  <section class="hero">
+    <div>
+      <div class="tag r d1"><i>🚐</i>MOBILE DOG &amp; CAT GROOMING<span class="xl"> · SOUTH FLORIDA</span></div>
+      <h1 class="r d2">A spa day at your door. <span class="hl">Watch&nbsp;it&nbsp;live.</span></h1>
+      <p class="lead r d3">Our Mercedes-Benz Sprinter spas park at your home, and with our <b>Live Pet Cam®</b> you can watch every minute of your dog or cat's grooming from your couch.</p>
+      <div class="ctas r d4">
+        <a class="btn pink" href="https://booking.moego.pet/ol/VlegacIV/book" target="_blank" rel="noopener">Book online <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn" href="tel:+18885307297">Call 1 888 530-PAWS <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+
+    <div class="art r d3">
+      <svg class="doodle dd2" viewBox="0 0 46 40"><path d="M6 30 16 6M22 34 34 14M30 38 42 28"/></svg>
+      
+      <img class="van" src="/p/purrfect-grooming/van.png" alt="Purrfect Grooming mobile spa van">
+      <div class="blob b1"><img src="/p/purrfect-grooming/door.jpg" alt="Purrfect groomer welcoming a golden retriever at home"></div>
+      <div class="blob b2"><img src="/p/purrfect-grooming/livecam.jpg" alt="Watching a grooming on the Live Pet Cam"></div><span class="live">LIVE PET CAM</span>
+      <svg class="doodle dd3" viewBox="0 0 70 30"><path d="M4 22c8-14 14-14 16 0 3-14 10-14 14 0 4-14 10-14 14 0 4-14 10-14 16-6"/></svg>
+      <div class="badge r d5">
+        <svg class="ring" viewBox="0 0 100 100"><defs><path id="c" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0"/></defs><text font-family="Poppins" font-weight="700" font-size="9.4"><textPath href="#c" textLength="236" lengthAdjust="spacing">★ 1,000+ FIVE-STAR VISITS </textPath></text></svg>
+        <b>4.8<small>★★★★★</small></b>
+      </div>
+    </div>
+  </section>
+
+  <div class="feats r d5">
+    <div class="feat"><div class="ico">🚐</div><div><b>Spa on wheels</b><small>Right at your door</small></div></div>
+    <div class="feat"><div class="ico">📹</div><div><b>Live Pet Cam®</b><small>Watch in real time</small></div></div>
+    <div class="feat"><div class="ico">🐱</div><div><b>Dogs &amp; cats</b><small>4.8 from 1,026 Google reviews</small></div></div>
+  </div>
+
+  <div class="credit">Redesign preview by <a href="https://gridly-ai-studio.vercel.app" target="_blank" rel="noopener">Gridly AI Studio</a></div>
+</div>
+</body>
+</html>
