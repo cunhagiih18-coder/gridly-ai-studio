@@ -15,7 +15,7 @@ html,body{margin:0;background:#0f1a24;color:#fff;font-family:Inter,system-ui,san
 a{color:inherit;text-decoration:none}
 .hero{position:relative;min-height:100vh;min-height:100svh;max-height:980px;display:flex;flex-direction:column;overflow:hidden}
 .bg{position:absolute;inset:0}
-.bg img{width:100%;height:100%;object-fit:cover;object-position:20% 40%;transform:scale(1.05);animation:z 2.4s cubic-bezier(.2,.7,.2,1) forwards}
+.bg img{width:100%;height:100%;object-fit:cover;object-position:22% 30%;transform:scale(1.05);animation:z 2.4s cubic-bezier(.2,.7,.2,1) forwards}
 .flip img{transform:scaleX(-1.05) scaleY(1.05)!important;animation:none!important}
 @keyframes z{to{transform:scale(1)}}
 .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,18,26,.88) 0%,rgba(10,18,26,.62) 38%,rgba(10,18,26,.12) 70%,rgba(10,18,26,0) 100%),linear-gradient(0deg,rgba(10,18,26,.75) 0%,rgba(10,18,26,0) 40%)}
@@ -34,8 +34,10 @@ nav{margin-top:18px;display:flex;align-items:center;justify-content:space-betwee
 .content{flex:1;display:grid;grid-template-columns:1.15fr .85fr;align-items:end;gap:40px;padding:70px 0 0}
 .pill{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(10px);padding:7px 12px 7px 8px;border-radius:99px}
 .pill i{width:20px;height:20px;border-radius:50%;background:var(--acc);display:grid;place-items:center;font-style:normal;font-size:11px}
-h1{font:500 clamp(42px,5vw,70px)/1.02 Inter;letter-spacing:-.04em;margin:20px 0 0}
-h1 em{display:block;font:italic 400 1.08em/1 "Instrument Serif",serif;letter-spacing:-.01em;color:var(--acc2)}
+h1{font:500 clamp(42px,4.6vw,66px)/1.02 Inter;letter-spacing:-.04em;margin:20px 0 0}
+.nw{white-space:nowrap}
+h1{text-wrap:balance}
+h1 em{display:block;margin-top:.06em;font:italic 400 1.08em/1 "Instrument Serif",serif;letter-spacing:-.01em;color:var(--acc2)}
 .right p{font-size:15.5px;line-height:1.7;color:rgba(255,255,255,.82);margin:0 0 22px;max-width:440px}
 .ctas{display:flex;gap:10px;flex-wrap:wrap}
 .foot{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:end;border-top:1px solid rgba(255,255,255,.22);margin-top:36px;padding:22px 0 30px}
@@ -55,13 +57,17 @@ h1 em{display:block;font:italic 400 1.08em/1 "Instrument Serif",serif;letter-spa
 @keyframes in{to{opacity:1;transform:none}}
 @media(max-width:980px){.menu{display:none}}
 @media(max-width:760px){
- .wrap{padding:0 14px}
+ .wrap{padding:0 22px}
  nav{padding:8px 8px 8px 12px}
  .nav-cta{padding:10px 14px;font-size:12.5px}
- .bg img{object-position:15% 30%}
+ .bg img{object-position:18% 25%}
  .bg::after{background:linear-gradient(0deg,rgba(10,18,26,.96) 0%,rgba(10,18,26,.85) 45%,rgba(10,18,26,.25) 75%,rgba(10,18,26,.1) 100%)}
- .content{grid-template-columns:1fr;gap:18px;padding-top:0;align-items:end}
- h1{font-size:40px}
+ .content{grid-template-columns:1fr;gap:16px;padding-top:0;align-content:end;align-items:end}
+ .hero{min-height:100svh}
+ .foot{padding-bottom:26px}
+ nav{margin-top:14px}
+ h1{font-size:38px;margin-top:14px}
+ .pill{font-size:10px;letter-spacing:.06em}
  .right p{font-size:14.5px}
  .ctas .btn{flex:1;justify-content:center}
  .foot{grid-template-columns:1fr;gap:18px;margin-top:22px}
@@ -71,7 +77,7 @@ h1 em{display:block;font:italic 400 1.08em/1 "Instrument Serif",serif;letter-spa
 </head>
 <body>
 <section class="hero">
- <div class="bg flip"><img src="https://images.pexels.com/photos/5262276/pexels-photo-5262276.jpeg?auto=compress&cs=tinysrgb&w=2200" alt="Duas mulheres sorrindo"></div>
+ <div class="bg flip"><img src="https://images.pexels.com/photos/10157816/pexels-photo-10157816.jpeg?auto=compress&cs=tinysrgb&w=2200" alt="Mulher sorrindo"></div>
  <div class="wrap">
   <nav class="r">
    <a href="#" class="logo"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3c-2.5 0-4 2-4 4.5 0 3 1.5 4.5 2 7 .6 3 1 6.5 2.5 6.5S9.5 17 12 17s3 4 4.5 4 1.9-3.5 2.5-6.5c.5-2.5 2-4 2-7C21 5 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3Z"/></svg></i><span>ADA ODONTOLOGIA<small>Dentista em Itajaí</small></span></a>
@@ -81,8 +87,8 @@ h1 em{display:block;font:italic 400 1.08em/1 "Instrument Serif",serif;letter-spa
  </div>
  <div class="wrap content">
   <div class="left">
-   <div class="pill r d1"><i>✦</i>Odontologia humanizada · São Vicente</div>
-   <h1 class="r d2">Cuidar do seu sorriso<em>não precisa ser padrão.</em></h1>
+   <div class="pill r d1"><i>✦</i>Odontologia humanizada</div>
+   <h1 class="r d2"><span class="nw">Cuidar do</span> <span class="nw">seu sorriso</span><em><span class="nw">não precisa</span> <span class="nw">ser padrão.</span></em></h1>
   </div>
   <div class="right r d3">
    <p>Odontologia personalizada e humanizada no São Vicente, em Itajaí, com a Dra. Emilly Zerbetti. Aparelho, clínica geral e estética, com horários até as 22h.</p>
