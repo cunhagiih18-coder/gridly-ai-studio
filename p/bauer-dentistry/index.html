@@ -49,7 +49,7 @@ h1 span{display:block;color:var(--acc2)}
 .card{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border-radius:24px;padding:18px}
 .doc{display:flex;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px solid rgba(255,255,255,.14)}
 .av{width:44px;height:44px;border-radius:50%;background:var(--acc);display:grid;place-items:center;font-weight:600;font-size:16px;flex:none;box-shadow:0 0 0 3px rgba(255,255,255,.2)}
-.doc b{display:block;font-weight:500;font-size:15px}
+.doc b{display:block;white-space:nowrap;font-weight:500;font-size:15px}
 .doc small{display:block;font-size:12.5px;color:rgba(255,255,255,.65);margin-top:2px}
 .doc em{margin-left:auto;font-style:normal;font-size:12px;background:rgba(94,227,154,.18);color:#a7f3c8;padding:5px 9px;border-radius:99px;white-space:nowrap}
 .lab{font-size:12.5px;color:rgba(255,255,255,.65);margin:16px 0 10px;display:flex;justify-content:space-between}
@@ -104,6 +104,7 @@ h1 span{display:block;color:var(--acc2)}
  .tis{gap:12px 18px}
  .ti{font-size:13px}
 }
+@media (max-width:440px){.logo small{display:none}.hm{display:none}}
 @media (max-width:380px){h1{font-size:35px}}
 </style>
 </head>
@@ -122,14 +123,14 @@ h1 span{display:block;color:var(--acc2)}
   </nav>
   <div class="main">
    <div class="copy">
-    <div class="pill r d1"><i></i>Open today · Same-week appointments in South Tampa</div>
+    <div class="pill r d1"><i></i><span class="hm">Open today · </span>Same-week appointments in South Tampa</div>
     <h1 class="r d2">Confident smiles, <span>gently crafted.</span></h1>
     <p class="lead r d3">Cosmetic, sedation and general dentistry by Dr. Marnie Bauer, for Hyde Park, Bayshore and all of South Tampa.</p>
     <div class="ctas r d4"><a class="btn w" href="#book">Book appointment <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn g" href="#">Our treatments</a></div>
-    <div class="stats r d5"><div><b>25+</b><span>Years of care</span></div><div><b>Sedation</b><span>For anxious patients</span></div><div><b>4.8★</b><span>495 Google reviews</span></div></div>
+    <div class="stats r d5"><div><b>Free</b><span>Smile consultation</span></div><div><b>Sedation</b><span>For anxious patients</span></div><div><b>4.8★</b><span>495 Google reviews</span></div></div>
    </div>
    <div class="card r d4" id="book">
-    <div class="doc"><div class="av">B</div><div><b>Dr. Marnie Bauer</b><small>Cosmetic & sedation dentist</small></div><em>Accepting new patients</em></div>
+    <div class="doc"><div class="av">B</div><div><b>Dr. Marnie Bauer</b><small>Cosmetic & sedation dentist</small></div><em>New patients</em></div>
     <div class="lab"><span>Next available appointment</span><span id="mo"></span></div>
     <div class="days" id="days"></div>
     <div class="lab"><span>Choose a time</span></div>
