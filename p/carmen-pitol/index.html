@@ -15,7 +15,8 @@ html,body{margin:0;background:#0f1a24;color:#fff;font-family:Inter,system-ui,san
 a{color:inherit;text-decoration:none}
 .hero{position:relative;min-height:100vh;min-height:100svh;max-height:980px;display:flex;flex-direction:column;overflow:hidden}
 .bg{position:absolute;inset:0}
-.bg img{width:100%;height:100%;object-fit:cover;object-position:38% 35%;transform:scale(1.05);animation:z 2.4s cubic-bezier(.2,.7,.2,1) forwards}
+.bg img{width:100%;height:100%;object-fit:cover;object-position:30% 35%;transform:scale(1.05);animation:z 2.4s cubic-bezier(.2,.7,.2,1) forwards}
+.flip img{transform:scaleX(-1.05) scaleY(1.05)!important;animation:none!important}
 @keyframes z{to{transform:scale(1)}}
 .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,18,26,.88) 0%,rgba(10,18,26,.62) 38%,rgba(10,18,26,.12) 70%,rgba(10,18,26,0) 100%),linear-gradient(0deg,rgba(10,18,26,.75) 0%,rgba(10,18,26,0) 40%)}
 .wrap{position:relative;z-index:2;width:100%;max-width:1240px;margin:0 auto;padding:0 32px}
@@ -70,7 +71,7 @@ h1 em{display:block;font:italic 400 1.08em/1 "Instrument Serif",serif;letter-spa
 </head>
 <body>
 <section class="hero">
- <div class="bg"><img src="https://images.pexels.com/photos/3781553/pexels-photo-3781553.jpeg?auto=compress&cs=tinysrgb&w=2200" alt="Mulher sorrindo"></div>
+ <div class="bg flip"><img src="https://images.pexels.com/photos/3781553/pexels-photo-3781553.jpeg?auto=compress&cs=tinysrgb&w=2200" alt="Mulher sorrindo"></div>
  <div class="wrap">
   <nav class="r">
    <a href="#" class="logo"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3c-2.5 0-4 2-4 4.5 0 3 1.5 4.5 2 7 .6 3 1 6.5 2.5 6.5S9.5 17 12 17s3 4 4.5 4 1.9-3.5 2.5-6.5c.5-2.5 2-4 2-7C21 5 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3Z"/></svg></i><span>DRA. CARMEN PITOL<small>Lentes em resina · CRO/SC 16275</small></span></a>
