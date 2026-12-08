@@ -15,7 +15,8 @@ html,body{margin:0;background:#0f1a24;color:#fff;font-family:Inter,system-ui,san
 a{color:inherit;text-decoration:none}
 .hero{position:relative;min-height:100vh;min-height:100svh;max-height:980px;display:flex;flex-direction:column;overflow:hidden}
 .bg{position:absolute;inset:0}
-.bg img{width:100%;height:100%;object-fit:cover;object-position:65% 35%;transform:scale(1.05);animation:z 2.4s cubic-bezier(.2,.7,.2,1) forwards}
+.bg img{width:100%;height:100%;object-fit:cover;object-position:20% 40%;transform:scale(1.05);animation:z 2.4s cubic-bezier(.2,.7,.2,1) forwards}
+.flip img{transform:scaleX(-1.05) scaleY(1.05)!important;animation:none!important}
 @keyframes z{to{transform:scale(1)}}
 .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,18,26,.88) 0%,rgba(10,18,26,.62) 38%,rgba(10,18,26,.12) 70%,rgba(10,18,26,0) 100%),linear-gradient(0deg,rgba(10,18,26,.75) 0%,rgba(10,18,26,0) 40%)}
 .wrap{position:relative;z-index:2;width:100%;max-width:1240px;margin:0 auto;padding:0 32px}
@@ -43,7 +44,7 @@ h1 em{display:block;font:italic 400 1.08em/1 "Instrument Serif",serif;letter-spa
 .checks span::before{content:"✓";width:20px;height:20px;border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;font-size:11px;font-weight:700}
 .rate{display:flex;align-items:center;gap:14px}
 .rate .card{width:72px;height:72px;border-radius:14px;overflow:hidden;border:2px solid rgba(255,255,255,.6);flex:none}
-.rate .card img{width:100%;height:100%;object-fit:cover;object-position:40% 30%}
+.rate .card img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
 .rate b{display:block;font:400 30px/1 "Instrument Serif",serif}
 .rate .st{color:#ffcf5a;letter-spacing:2px;font-size:13px}
 .rate small{display:block;font-size:12.5px;color:rgba(255,255,255,.8);margin-top:3px}
@@ -57,7 +58,7 @@ h1 em{display:block;font:italic 400 1.08em/1 "Instrument Serif",serif;letter-spa
  .wrap{padding:0 14px}
  nav{padding:8px 8px 8px 12px}
  .nav-cta{padding:10px 14px;font-size:12.5px}
- .bg img{object-position:72% 30%}
+ .bg img{object-position:15% 30%}
  .bg::after{background:linear-gradient(0deg,rgba(10,18,26,.96) 0%,rgba(10,18,26,.85) 45%,rgba(10,18,26,.25) 75%,rgba(10,18,26,.1) 100%)}
  .content{grid-template-columns:1fr;gap:18px;padding-top:0;align-items:end}
  h1{font-size:40px}
@@ -70,7 +71,7 @@ h1 em{display:block;font:italic 400 1.08em/1 "Instrument Serif",serif;letter-spa
 </head>
 <body>
 <section class="hero">
- <div class="bg"><img src="https://images.pexels.com/photos/8413334/pexels-photo-8413334.jpeg?auto=compress&cs=tinysrgb&w=2200" alt="Dentista atendendo paciente"></div>
+ <div class="bg flip"><img src="https://images.pexels.com/photos/5262276/pexels-photo-5262276.jpeg?auto=compress&cs=tinysrgb&w=2200" alt="Duas mulheres sorrindo"></div>
  <div class="wrap">
   <nav class="r">
    <a href="#" class="logo"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3c-2.5 0-4 2-4 4.5 0 3 1.5 4.5 2 7 .6 3 1 6.5 2.5 6.5S9.5 17 12 17s3 4 4.5 4 1.9-3.5 2.5-6.5c.5-2.5 2-4 2-7C21 5 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3Z"/></svg></i><span>ADA ODONTOLOGIA<small>Dentista em Itajaí</small></span></a>
@@ -93,7 +94,7 @@ h1 em{display:block;font:italic 400 1.08em/1 "Instrument Serif",serif;letter-spa
  </div>
  <div class="wrap foot r d4">
   <div class="checks"><span>Atendimento até 22h</span><span>Aparelho ortodôntico</span><span>Aceita convênios</span></div>
-  <div class="rate"><div class="card"><img src="https://images.pexels.com/photos/3781553/pexels-photo-3781553.jpeg?auto=compress&cs=tinysrgb&w=300" alt=""></div><div><b>5,0</b><span class="st">★★★★★</span><small>48 avaliações no Google</small></div></div>
+  <div class="rate"><div class="card"><img src="https://images.pexels.com/photos/16212691/pexels-photo-16212691/free-photo-of-beautiful-gummy-smile-with-white-teeth.png?auto=compress&cs=tinysrgb&w=300" alt=""></div><div><b>5,0</b><span class="st">★★★★★</span><small>48 avaliações no Google</small></div></div>
  </div>
 </section>
 <div class="credit">Prévia de redesign feita por <a href="https://gridly-ai-studio.vercel.app" target="_blank" rel="noopener">Gridly AI Studio</a> · imagens ilustrativas</div>
