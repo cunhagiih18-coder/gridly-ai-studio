@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dra. Carmen Pitol · Lentes em resina em Balneário Camboriú</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--acc:#6b7a3a;--acc2:#e9d9a6;--ink:#0f1a24}
+*{box-sizing:border-box}
+html,body{margin:0;background:#0f1a24;color:#fff;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.hero{position:relative;min-height:100vh;min-height:100svh;max-height:980px;display:flex;flex-direction:column;overflow:hidden}
+.bg{position:absolute;inset:0}
+.bg img{width:100%;height:100%;object-fit:cover;object-position:38% 35%;transform:scale(1.05);animation:z 2.4s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes z{to{transform:scale(1)}}
+.bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,18,26,.88) 0%,rgba(10,18,26,.62) 38%,rgba(10,18,26,.12) 70%,rgba(10,18,26,0) 100%),linear-gradient(0deg,rgba(10,18,26,.75) 0%,rgba(10,18,26,0) 40%)}
+.wrap{position:relative;z-index:2;width:100%;max-width:1240px;margin:0 auto;padding:0 32px}
+nav{margin-top:18px;display:flex;align-items:center;justify-content:space-between;gap:20px;background:rgba(255,255,255,.95);color:var(--ink);border-radius:16px;padding:10px 10px 10px 18px;box-shadow:0 10px 40px rgba(0,0,0,.15)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;letter-spacing:.02em}
+.logo i{width:32px;height:32px;border-radius:9px;background:var(--acc);display:grid;place-items:center;color:#fff}
+.logo i svg{width:18px;height:18px}
+.logo small{display:block;font-weight:400;font-size:11px;color:#6a7480;letter-spacing:0}
+.menu{display:flex;gap:28px;font-size:13.5px;color:#3c4652}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:12px;padding:13px 20px;font:500 14px Inter;transition:.2s;white-space:nowrap}
+.btn.pri{background:var(--acc);color:#fff}
+.btn.pri:hover{filter:brightness(1.08)}
+.btn.ghost{background:#fff;color:var(--ink)}
+.btn svg{width:16px;height:16px}
+.content{flex:1;display:grid;grid-template-columns:1.15fr .85fr;align-items:end;gap:40px;padding:70px 0 0}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(10px);padding:7px 12px 7px 8px;border-radius:99px}
+.pill i{width:20px;height:20px;border-radius:50%;background:var(--acc);display:grid;place-items:center;font-style:normal;font-size:11px}
+h1{font:500 clamp(42px,5vw,70px)/1.02 Inter;letter-spacing:-.04em;margin:20px 0 0}
+h1 em{display:block;font:italic 400 1.08em/1 "Instrument Serif",serif;letter-spacing:-.01em;color:var(--acc2)}
+.right p{font-size:15.5px;line-height:1.7;color:rgba(255,255,255,.82);margin:0 0 22px;max-width:440px}
+.ctas{display:flex;gap:10px;flex-wrap:wrap}
+.foot{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:end;border-top:1px solid rgba(255,255,255,.22);margin-top:36px;padding:22px 0 30px}
+.checks{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:14px}
+.checks span{display:flex;align-items:center;gap:8px}
+.checks span::before{content:"✓";width:20px;height:20px;border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;font-size:11px;font-weight:700}
+.rate{display:flex;align-items:center;gap:14px}
+.rate .card{width:72px;height:72px;border-radius:14px;overflow:hidden;border:2px solid rgba(255,255,255,.6);flex:none}
+.rate .card img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.rate b{display:block;font:400 30px/1 "Instrument Serif",serif}
+.rate .st{color:#ffcf5a;letter-spacing:2px;font-size:13px}
+.rate small{display:block;font-size:12.5px;color:rgba(255,255,255,.8);margin-top:3px}
+.credit{position:relative;z-index:2;text-align:center;font-size:11px;color:rgba(255,255,255,.55);padding:12px;background:#0f1a24}
+.credit a{text-decoration:underline}
+.r{opacity:0;transform:translateY(16px);animation:in .9s cubic-bezier(.2,.7,.2,1) forwards}
+.d1{animation-delay:.1s}.d2{animation-delay:.22s}.d3{animation-delay:.36s}.d4{animation-delay:.5s}
+@keyframes in{to{opacity:1;transform:none}}
+@media(max-width:980px){.menu{display:none}}
+@media(max-width:760px){
+ .wrap{padding:0 14px}
+ nav{padding:8px 8px 8px 12px}
+ .nav-cta{padding:10px 14px;font-size:12.5px}
+ .bg img{object-position:30% 20%}
+ .bg::after{background:linear-gradient(0deg,rgba(10,18,26,.96) 0%,rgba(10,18,26,.85) 45%,rgba(10,18,26,.25) 75%,rgba(10,18,26,.1) 100%)}
+ .content{grid-template-columns:1fr;gap:18px;padding-top:0;align-items:end}
+ h1{font-size:40px}
+ .right p{font-size:14.5px}
+ .ctas .btn{flex:1;justify-content:center}
+ .foot{grid-template-columns:1fr;gap:18px;margin-top:22px}
+ .checks{font-size:13px}
+}
+</style>
+</head>
+<body>
+<section class="hero">
+ <div class="bg"><img src="https://images.pexels.com/photos/3781553/pexels-photo-3781553.jpeg?auto=compress&cs=tinysrgb&w=2200" alt="Mulher sorrindo"></div>
+ <div class="wrap">
+  <nav class="r">
+   <a href="#" class="logo"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3c-2.5 0-4 2-4 4.5 0 3 1.5 4.5 2 7 .6 3 1 6.5 2.5 6.5S9.5 17 12 17s3 4 4.5 4 1.9-3.5 2.5-6.5c.5-2.5 2-4 2-7C21 5 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3Z"/></svg></i><span>DRA. CARMEN PITOL<small>Lentes em resina · CRO/SC 16275</small></span></a>
+   <div class="menu"><a>Lentes em resina</a><a>Antes e depois</a><a>A clínica</a><a>Contato</a></div>
+   <a class="btn pri nav-cta" href="https://w.app/dra_carmen_pitol" target="_blank" rel="noopener">Agendar avaliação</a>
+  </nav>
+ </div>
+ <div class="wrap content">
+  <div class="left">
+   <div class="pill r d1"><i>✦</i>Referência em lentes em resina</div>
+   <h1 class="r d2">Seu sorriso, mais bonito.<em>E ainda natural.</em></h1>
+  </div>
+  <div class="right r d3">
+   <p>Lentes em resina feitas com naturalidade pela Dra. Carmen Pitol, no Centro de Balneário Camboriú. Planejamento personalizado para um sorriso que é a sua cara.</p>
+   <div class="ctas">
+    <a class="btn pri" href="https://w.app/dra_carmen_pitol" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>Agendar pelo WhatsApp</a>
+    <a class="btn ghost" href="https://instagram.com/dracarmenpitol" target="_blank" rel="noopener">Ver antes e depois</a>
+   </div>
+  </div>
+ </div>
+ <div class="wrap foot r d4">
+  <div class="checks"><span>Lentes em resina</span><span>Planejamento do sorriso</span><span>Centro de BC</span></div>
+  <div class="rate"><div class="card"><img src="https://images.pexels.com/photos/16212691/pexels-photo-16212691/free-photo-of-beautiful-gummy-smile-with-white-teeth.png?auto=compress&cs=tinysrgb&w=300" alt=""></div><div><b>5,0</b><span class="st">★★★★★</span><small>836 avaliações no Google</small></div></div>
+ </div>
+</section>
+<div class="credit">Prévia de redesign feita por <a href="https://gridly-ai-studio.vercel.app" target="_blank" rel="noopener">Gridly AI Studio</a> · imagens ilustrativas</div>
+</body>
+</html>
